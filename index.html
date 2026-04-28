@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Spotify Clone</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="main">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2 class="logo">Spotify</h2>
+        <div class="nav-option">Home</div>
+        <div class="nav-option">Search</div>
+        <div class="nav-option">Your Library</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <h1>Trending Songs</h1>
+
+        <div class="card-container">
+
+            <div class="card" onclick="playSong(0)">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500">
+                <h3>Softly</h3>
+                <p>Karan Aujla</p>
+            </div>
+
+            <div class="card" onclick="playSong(1)">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500">
+                <h3>On Top</h3>
+                <p>Karan Aujla</p>
+            </div>
+
+            <div class="card" onclick="playSong(2)">
+                <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?w=500">
+                <h3>52 Bars</h3>
+                <p>Karan Aujla</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- Music Player -->
+<div class="music-player">
+    <div class="player-left">
+        <img id="player-img" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=200">
+        <div>
+            <h4 id="player-title">Softly</h4>
+            <p id="player-artist">Karan Aujla</p>
+        </div>
+    </div>
+
+    <div class="player-center">
+        <button onclick="togglePlay()">Play / Pause</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
