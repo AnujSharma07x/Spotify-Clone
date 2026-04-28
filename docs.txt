@@ -1,1 +1,12 @@
-- 1.  hghdfjwhj
+1. checkout main
+2. git pull
+3. git checkout -b feat/<>
+4. git add .
+5. git commit -m "msg"
+6. git push
+
+==============
+Got to Github
+1. Raise a PR
+2. Merge the PR to main
+3. Vercel - auto  deploy
